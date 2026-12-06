@@ -6,7 +6,7 @@ websockets>=12.0
 
 # Pydantic — unpinned so pip uses pre-built wheels on Python 3.14
 pydantic>=2.10
-pydantic-settings>=2.6
+pydantic-settings>=2.16.3
 
 # AI / Agents
 langgraph>=1.0.10
