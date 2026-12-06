@@ -62,7 +62,7 @@ Receipt Image -> OCR -> Normalize -> Enrich -> Persist
 ```
 
 ## Tech Stack
-- **Frontend**: Next.js 14 + TypeScript + Tailwind CSS + Recharts
+- **Frontend**: Next.js 16 + TypeScript + Tailwind CSS + Recharts
 - **Backend**: FastAPI + WebSocket
 - **Orchestration**: LangGraph StateGraph
 - **AI**: Gemini 2.5 Pro, IBM watsonx.ai

@@ -32,7 +32,7 @@ Students upload photos of healthcare receipts (dental bills, pharmacy receipts).
 
 ```
 genaihack/
-├── frontend/                # Next.js 14 (TypeScript + Tailwind + ShadCN)
+├── frontend/                # Next.js 16 (TypeScript + Tailwind + ShadCN)
 │   ├── app/                 # App Router pages
 │   │   ├── benefits/        # Benefits explorer
 │   │   ├── cases/           # Fraud cases + detail pages
@@ -110,7 +110,7 @@ All scoring weights, thresholds, and tolerances are centralized in `agents/reaso
 
 ## Tech Stack
 
-- **Frontend**: Next.js 14 (App Router), TypeScript, Tailwind CSS, ShadCN UI, Magic UI
+- **Frontend**: Next.js 16 (App Router), TypeScript, Tailwind CSS, ShadCN UI, Magic UI
 - **Backend**: FastAPI (Python 3.11+), WebSocket for real-time agent tracing
 - **Orchestration**: LangGraph (StateGraph with parallel branching)
 - **AI**: Gemini 2.0 Flash (OCR + reasoning), IBM watsonx.ai (compliance, optional)
